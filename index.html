@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Haard Shah</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Haard Shah is a data scientist and applied AI engineer working on language technology for mental-health support, and the founder of Dare Labs.">
+<link rel="canonical" href="https://shahhaard47.github.io/">
+<meta property="og:type" content="website"><meta property="og:title" content="Haard Shah"><meta property="og:url" content="https://shahhaard47.github.io/">
+<meta property="og:description" content="Haard Shah is a data scientist and applied AI engineer working on language technology for mental-health support, and the founder of Dare Labs."><meta property="og:image" content="https://shahhaard47.github.io/haard.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%233d4056'/%3E%3Cpath d='M0 11q8-7 16 0t16 0M0 21q8-7 16 0t16 0' fill='none' stroke='%23f94c54' stroke-width='4'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600&family=STIX+Two+Text:ital,wght@0,400;0,500;0,600;1,400&display=swap">
+<style>
+:root{color-scheme:light;--bg:#fff;--ink:#1b1d2b;--soft:#565a70;--line:#dcdde6;--sun:#f3dc22;--red:#f94c54;--navy:#3d4056;--link:#30386e}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Public Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"STIX Two Text",Georgia,serif;font-weight:500;line-height:1.12;margin:0;text-wrap:balance}
+h1{font-size:clamp(46px,7vw,84px);letter-spacing:-.02em;line-height:1}
+h2{font-size:clamp(30px,3.6vw,42px)}h3{font-size:22px;line-height:1.25}
+p{margin:0}a{color:var(--link);text-underline-offset:3px;text-decoration-thickness:1px}
+a:focus-visible,button:focus-visible{outline:3px solid var(--sun);outline-offset:3px;border-radius:3px}
+.in{max-width:1180px;margin:auto;padding-inline:max(5vw,18px)}
+header{position:sticky;top:0;z-index:5;background:var(--navy);color:#fff}
+header .in{display:flex;align-items:center;gap:8px 26px;min-height:60px}
+header a{color:inherit;text-decoration:none;font-size:15px;padding:12px 0}header a:hover{text-decoration:underline}
+header .me{font:600 20px "STIX Two Text",Georgia,serif;margin-right:auto}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:4px;background:var(--sun);color:#151c33;font-weight:600;text-decoration:none;border:0}
+header .btn{min-height:40px;padding:0 16px}
+.hero{--b:76%;position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,47%);height:min(62vw,800px,max(560px,86vh));background:linear-gradient(var(--navy) var(--b),var(--bg) var(--b));overflow:hidden}
+.hero canvas{position:absolute;inset:0;width:100%;height:100%}
+.hero .txt{position:relative;z-index:2;height:var(--b);align-content:center;justify-items:start;color:#fff;--link:#fff;padding:20px 0 20px max(5vw,18px,calc((100vw - 1180px)/2 + 5vw));display:grid;gap:22px}
+.hero .act{position:absolute;left:max(5vw,18px,calc((100vw - 1180px)/2 + 5vw));right:8%;top:calc(100% + 24px);--link:#30386e}
+.hero .txt p{font-size:clamp(18px,1.6vw,21px);line-height:1.5;max-width:23em}
+.hero img{position:relative;z-index:1;width:100%;height:100%;object-fit:cover;object-position:0 10%;display:block;-webkit-mask:linear-gradient(90deg,#0000,#000 9%);mask:linear-gradient(90deg,#0000,#000 9%)}
+.act{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center}.act a:not(.btn){padding:10px 0}
+section{padding-block:clamp(48px,7vw,88px)}
+.two{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:24px 56px}
+.two .body{display:grid;gap:18px;max-width:43em}
+.navy{position:relative;overflow:hidden;background:var(--navy);color:#fff;--link:#ffe94d;--soft:#d2d5e3;--line:#5b5f7a}
+.navy .in{position:relative}#arcs{position:absolute;right:0;top:0;width:min(620px,62vw);height:min(620px,62vw)}
+#strip{display:block;width:100%;height:clamp(90px,11vw,150px);background:var(--navy)}
+.pub{display:grid;grid-template-columns:72px minmax(0,1fr);gap:6px 28px;padding:26px 0;border-top:1px solid var(--line)}
+.pub .y{font:500 26px/1.1 "STIX Two Text",Georgia,serif}.pub div{display:grid;gap:7px;max-width:47em}
+.soft{color:var(--soft)}.pub i{font-family:"STIX Two Text",Georgia,serif;font-size:18px}
+.pub .find{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:10px}
+.find span{display:block;font-size:15px;line-height:1.35}.find svg{display:block;width:100%;height:26px;margin-bottom:6px;fill:var(--sun)}.find .dn svg{fill:var(--red)}.find b{display:block;font:500 21px/1.2 "STIX Two Text",Georgia,serif;margin-bottom:2px}
+.row{position:relative;display:grid;grid-template-columns:150px minmax(0,1fr);gap:4px 28px;padding:22px 0;border-top:1px solid var(--line)}
+.row::before{content:"";position:absolute;left:0;top:-6px;width:92px;height:11px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 10' preserveAspectRatio='none'%3E%3Cpath fill='%23f94c54' d='M0 3C20 0 34 1 52 3.6S86 4 120 5C86 6.4 70 5.6 52 7S20 10 0 7Z'/%3E%3C/svg%3E") 0/100% 100% no-repeat;transition:width .5s cubic-bezier(.2,.8,.2,1)}.row:hover::before{width:190px}
+.row .y{color:var(--soft);font-size:15px;padding-top:4px}.row div{display:grid;gap:6px;max-width:44em}
+.cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:48px 64px}
+.cols h2{font-size:30px;margin-bottom:18px}
+.sun{background:var(--sun);color:#1b1d2b;--link:#1b1d2b}.sun button{font:inherit;font-size:15px;min-height:44px;padding:0;border:0;background:none;color:inherit;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.sun .in{display:flex;flex-wrap:wrap;gap:24px 48px;align-items:center;justify-content:space-between}
+.sun nav{display:flex;flex-wrap:wrap;gap:6px 26px}.sun nav a{font-weight:600;padding:10px 0}
+#resume{display:none}
+body.cv main,body.cv .sun,body.cv #strip{display:none}body.cv #resume{display:block}
+.sheet{max-width:820px;margin:auto;padding:clamp(32px,5vw,64px) 18px 80px;font-size:16px;line-height:1.5}
+.sheet h1{font-size:44px}.sheet h2{font-size:22px;border-bottom:2px solid var(--ink);padding-bottom:5px;margin:30px 0 10px}
+.sheet .r{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 20px;margin-top:12px}.sheet .r p{grid-column:1/-1;color:var(--soft)}
+.sheet .r time{color:var(--soft);white-space:nowrap}.sheet .links{display:flex;flex-wrap:wrap;gap:4px 20px;margin-top:10px}.sheet .p{margin-top:10px}
+.back{display:inline-block;padding:10px 0;margin-bottom:14px}
+@media(max-width:900px){
+.hero{grid-template-columns:minmax(0,1fr);height:auto;background:var(--navy)}.hero canvas{bottom:auto;height:var(--b)}
+.hero .txt{height:auto;padding:40px 18px 44px}.hero .act{position:static;--link:#fff}.hero .txt p{max-width:29em}
+.hero img{height:auto;aspect-ratio:1.1;max-height:560px;object-position:50% 18%;-webkit-mask:none;mask:none}
+.two,.cols{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:700px){header .in{flex-wrap:nowrap;gap:16px;overflow-x:auto}header .me{display:none}header a{flex:none}body.cv header .me{display:block}
+.pub,.row{grid-template-columns:minmax(0,1fr)}.find b{font-size:18px}}
+@media(max-width:480px){.pub .find{grid-template-columns:minmax(0,1fr)}header a[href="#teaching"]{display:none}.sheet .r{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{header,.back{display:none}main,.sun,#strip{display:none}#resume{display:block}.sheet{padding:0;font-size:12.5px}}
+</style></head><body>
+<header><div class="in"><a class="me" href="#top">Haard Shah</a><a href="#research">Research</a><a href="#publications">Publications</a><a href="#work">Work</a><a href="#teaching">Teaching</a><a class="btn" href="#resume">Resume</a></div></header>
+
+<main id="top">
+<div class="hero" id="hero"><canvas id="ribbons" aria-hidden="true"></canvas><div class="txt" id="txt">
+<h1>Haard Shah</h1>
+<p>Data scientist and applied AI engineer. I work on language technology for mental-health support, and I founded <a href="https://www.darelabs.ai">Dare Labs</a>, where we build software and AI agents for businesses.</p>
+<div class="act"><a class="btn" href="#publications">Read the papers</a><a href="https://www.linkedin.com/in/haard-shah">LinkedIn</a><a href="https://scholar.google.com/citations?hl=en&amp;user=bj4ubcoAAAAJ">Google Scholar</a><a href="https://github.com/shahhaard47">GitHub</a></div>
+</div><img id="me" src="haard.jpg" alt="Portrait of Haard Shah, smiling, in glasses, a white collar and a navy sweater, between a painting of red waves and one of yellow arcs" width="1500" height="1400"></div>
+
+<section id="research"><div class="in two"><h2>What makes a supportive conversation work?</h2><div class="body">
+<p>That question runs through my research and my industry work. At Georgia Tech I worked with <a href="https://saltlab.stanford.edu/people/">Diyi Yang’s group</a> on the language of online peer counseling: which features of a conversation go with a good outcome, and how to suggest useful counseling techniques, such as motivational interviewing, to the person giving support.</p>
+<p>I have worked since 2022 with <a href="https://www.7cups.com">7 Cups</a>, an online service that connects people with trained listeners for emotional support. As its head of research through 2025, I worked on Noni, its support chatbot, and on content moderation, recommendations and the data pipelines behind them. The work continues in 2026, including a research collaboration with Carnegie Mellon University.</p>
+<p>Before that, as an undergraduate at NJIT, I helped build and test a power grid that delivers energy on request, in packets, the way a network delivers data. I am a co-author on three papers from that project.</p>
+</div></div></section>
+
+<section class="navy" id="publications"><canvas id="arcs" aria-hidden="true"></canvas><div class="in"><h2 style="margin-bottom:28px">Publications</h2><div id="pubs"></div></div></section>
+
+<section id="work"><div class="in two"><h2>Education and work</h2><div id="jobs"></div></div></section>
+
+<section id="teaching" style="padding-top:0"><div class="in cols">
+<div><h2>Teaching and mentoring</h2><div id="teach"></div></div>
+<div><h2>Projects</h2><div id="proj"></div></div>
+</div></section>
+</main>
+
+<canvas id="strip" aria-hidden="true"></canvas>
+<div class="sun"><section style="padding-block:44px"><div class="in"><h2>Say hello</h2><nav aria-label="Contact"><a href="https://www.linkedin.com/in/haard-shah">Message me on LinkedIn</a><a href="https://www.darelabs.ai">Work with Dare Labs</a><a href="#resume">See my resume</a></nav><button id="still" type="button">Pause motion</button></div></section></div>
+
+<article id="resume"><div class="sheet"><a class="back" href="#top">Back to the site</a>
+<h1>Haard Shah</h1><p style="margin-top:8px">Data scientist and applied AI engineer, New Jersey</p>
+<div class="links"><a href="https://www.linkedin.com/in/haard-shah">linkedin.com/in/haard-shah</a><a href="https://github.com/shahhaard47">github.com/shahhaard47</a><a href="https://www.darelabs.ai">darelabs.ai</a></div>
+<div id="sheet"></div></div></article>
+
+<script>{
+const $=i=>document.getElementById(i),A=(u,t)=>`<a href="${u}">${t}</a>`,ME='<strong>Haard Shah</strong>';
+const pubs=[
+{y:2023,t:'Metrics for Peer Counseling: Triangulating Success Outcomes for Online Therapy Platforms',a:`Tony Wang, <strong>Haard K. Shah</strong>, Raj Sanjay Shah, Yi-Chia Wang, Robert E. Kraut, Diyi Yang`,v:'CHI Conference on Human Factors in Computing Systems (CHI ’23), Hamburg',
+d:'Most studies of online counseling pick one measure of success. We compared several on the same platform and found that the choice changes the answer: the language that marks good counseling pointed in different directions.',
+f:[['dn','Lower','chance of staying in the community'],['','More','follow-ups with a counselor'],['','Higher','ratings for the counselor']],
+l:[['https://doi.org/10.1145/3544548.3581372','Publisher’s page'],['https://www.tonyywang.com/downloads/Wang_2023_ConversationSuccess.pdf','Read the paper']]},
+{y:2018,t:'An Energy Packet Switch for Digital Power Grids',a:`Roberto Rojas-Cessa, Chuan-Kuo Wong, Zhengqi Jiang, ${ME}, Haim Grebel, Ahmed Mohamed`,v:'IEEE International Conference on Internet of Things (iThings 2018), Halifax',
+d:'A switch that takes in energy from several sources as addressed packets, stores it in shared supercapacitors, and passes it on to the loads that asked for it.',l:[['https://arxiv.org/pdf/1809.08274','Read the paper']]},
+{y:2018,t:'Experimental Evaluation of Power Distribution to Reactive Loads in a Network-Controlled Delivery Grid',a:`Zhengqi Jiang, ${ME}, Roberto Rojas-Cessa, Haim Grebel, Ahmed Mohamed`,v:'IEEE International Workshop on Internet of Things: Networking Applications and Technologies (IoTNAT), at FMEC 2018, Barcelona',l:[['https://web.njit.edu/~rojasces/publications.php','Listed by the NJIT lab']]},
+{y:2017,t:'Reducing Frequency of Request Communications with Pro-active and Aggregated Power Management for the Controlled Delivery Power Grid',a:`${ME}, Matthew Petrula, Roberto Rojas-Cessa, Haim Grebel`,v:'Fourth National Workshop for REU Research in Network and Systems, at IEEE MASS 2017',
+d:'Loads that need steady power usually have to ask for it again in every time slot. We proposed one request that covers the whole need, and simulated it on a feeder with 100 users.',l:[['https://par.nsf.gov/servlets/purl/10064692','Read the paper']]}];
+const jobs=[
+['2026 to now',`Founder, ${A('https://www.darelabs.ai','Dare Labs')}`,'Building software and AI agents for businesses.'],
+['2026',`Continuing work with ${A('https://www.7cups.com','7 Cups')}`,'Includes a research collaboration with Carnegie Mellon University.'],
+['2022 to 2025','Head of Research, 7 Cups','Language models, the Noni support chatbot, content moderation, recommendations and data pipelines for an online emotional support service.'],
+['2021','M.S. in Computer Science, Georgia Institute of Technology','Specialization in Interactive Intelligence. GPA 4.00.'],
+['2020 to 2021','Research volunteer in natural language processing, Georgia Tech','Advised by Diyi Yang. Built text classifiers that recommend motivational interviewing techniques, and studied the language of counseling conversations.'],
+['2019','B.S. in Computer Science, New Jersey Institute of Technology','Albert Dorman Honors College, with a minor in Applied Mathematics. GPA 3.86.'],
+['2017 to 2018','Embedded systems software developer, Picatinny Arsenal','Optimized computer vision software to run in real time on small, embedded hardware.'],
+['2017 to 2018','Software developer, digital power grid research, NJIT','Wrote the Java and Python that ran an experimental grid on Raspberry Pi, in research sponsored by the National Science Foundation.']];
+const teach=[
+['Fall 2021','Teaching assistant, Georgia Tech',A('https://sites.cc.gatech.edu/classes/AY2022/cs4650_fall/','CS 4650, Natural Language Processing')+', taught by Diyi Yang.'],
+['2016 to 2018','Supplemental instructor, NJIT','Peer-led sessions for introductory math, from Algebra to Calculus I.'],
+['2018','Girls Who Code, Newark','Taught middle school students the basics of programming.'],
+['2017','Boys &amp; Girls Club of Newark','Taught Android app development to middle school students.'],
+['2015 to 2022','FIRST Robotics','Mentored a team in programming and debugging its robot.']];
+const proj=[
+['2020','Finding a way indoors without GPS',A('https://github.com/shahhaard47/HabitatAI-RL','An agent that estimates its own position')+' from camera and depth images alone, for the Habitat navigation challenge. With Akshay Krishnan, Mason Lilly and Prateek Vishal.'],
+['2018','Rewinder',A('https://devpost.com/software/rewinder-oxp13n','An iPhone app that saves a moment after it happens')+', built with Crossley Rozario. Google Techmaker Best Accessibility Hack at HackTCNJ 2018.'],
+['Side project','Impressionist','A Chrome extension for language learners, who imitate a character’s line on Netflix and get feedback on how they said it.']];
+const links=l=>l.map(x=>A(...x)).join(' &nbsp; ');
+$('pubs').innerHTML=pubs.map(p=>`<article class="pub"><span class="y">${p.y}</span><div><h3>${p.t}</h3><p class="soft">${p.a}</p><p><i>${p.v}</i></p>${p.d?`<p>${p.d}</p>`:''}${p.f?`<div class="find">${p.f.map(f=>`<span class="${f[0]}"><svg viewBox="0 0 200 26" preserveAspectRatio="none" aria-hidden="true"><path/></svg><b>${f[1]}</b>${f[2]}</span>`).join('')}</div>`:''}<p>${links(p.l)}</p></div></article>`).join('');
+const rows=a=>a.map(r=>`<div class="row"><span class="y">${r[0]}</span><div><h3>${r[1]}</h3><p class="soft">${r[2]}</p></div></div>`).join('');
+$('jobs').innerHTML=rows(jobs);$('teach').innerHTML=rows(teach);$('proj').innerHTML=rows(proj);
+const r=a=>a.map(x=>`<div class="r"><strong>${x[1]}</strong><time>${x[0]}</time><p>${x[2]}</p></div>`).join(''),edu=jobs.filter(j=>/^[MB]\.S\./.test(j[1]));
+$('sheet').innerHTML='<h2>Education</h2>'+r(edu)+'<h2>Publications</h2>'+pubs.map(p=>`<p class="p">${p.a}. “${p.t}.” <i>${p.v}</i>.</p>`).join('')+'<h2>Experience</h2>'+r(jobs.filter(j=>!edu.includes(j)))+'<h2>Teaching and mentoring</h2>'+r(teach)+'<h2>Selected projects</h2>'+r(proj)+'<h2>Skills</h2><p><strong>AI and machine learning:</strong> language models and agents, fine-tuning, retrieval, evaluation, PyTorch, TensorFlow, Hugging Face, scikit-learn</p><p style="margin-top:6px"><strong>Engineering:</strong> Python, SQL, TypeScript, Java, C and C++, Swift, AWS, Google Cloud</p>';
+const go=()=>{const cv=location.hash==='#resume',was=document.body.classList.contains('cv');document.body.classList.toggle('cv',cv);if(cv)scrollTo(0,0);else if(was){const e=$(location.hash.slice(1));e&&e.scrollIntoView()}};
+addEventListener('hashchange',go);go();
+}/* The paintings behind the portrait carry on through the page. Bands: centre and half-width of each red wave at the photo's left edge, as a share of its height. */
+{
+const $=i=>document.getElementById(i),RED='249,76,84',SUN='243,220,34',P=[[.0247,.0172],[.0812,.0225],[.1391,.0266],[.2022,.0209],[.27,.0169],[.3306,.02],[.3903,.0141],[.4534,.0172],[.5138,.0188],[.5734,.0166],[.6384,.0178],[.7016,.0203],[.75,.0138]];
+const calm=matchMedia('(prefers-reduced-motion:reduce)');let still=calm.matches,T=6,drift=0,last=0,sy=scrollY,mx=-1e4,my=-1e4,sw=0;
+const fit=c=>{const w=c.clientWidth,h=c.clientHeight,d=Math.min(devicePixelRatio||1,2);if(c.width!==Math.round(w*d)||c.height!==Math.round(h*d)){c.width=Math.round(w*d);c.height=Math.round(h*d)}const g=c.getContext('2d');g.setTransform(d,0,0,d,0,0);g.clearRect(0,0,w,h);return[g,w,h]};
+const band=(g,pts)=>{g.beginPath();pts.forEach((p,i)=>g[i?'lineTo':'moveTo'](p[0]+p[2],p[1]+p[3]));for(let i=pts.length;i--;)g.lineTo(pts[i][0]-pts[i][2],pts[i][1]-pts[i][3]);g.closePath();g.fill()};
+const lens=v=>.5+.5*Math.sin(v);
+function ribbons(t){
+  const [g,w,h]=fit($('ribbons'));if(!w||!h)return;const box=$('hero').getBoundingClientRect(),im=$('me').getBoundingClientRect(),side=im.left-box.left>40;let x0=w,B,end=h;
+  if(side){const s=Math.max(im.width/1500,im.height/1400),oy=(im.height-1400*s)*.1,H=1400*s;x0=im.left-box.left;end=oy+.7586*H;B=P.map(p=>[oy+p[0]*H,p[1]*H]);const v=end.toFixed(1)+'px';if($('hero').style.getPropertyValue('--b')!==v)$('hero').style.setProperty('--b',v)}
+  else{const v=$('txt').offsetHeight+'px';if($('hero').style.getPropertyValue('--b')!==v){$('hero').style.setProperty('--b',v);return ribbons(t)}B=[];for(let y=22;y<h+20;y+=44)B.push([y,11])}
+  const right=Math.max(...[...$('txt').querySelectorAll('h1,p')].map(e=>{const q=document.createRange();q.selectNodeContents(e);return q.getBoundingClientRect().right}))-box.left,gap=Math.max(side?30:0,x0-right),W=x0,o=side?1:.5;
+  const c=g.createLinearGradient(x0,0,0,0),a=v=>Math.min(1,Math.max(0,v/W));c.addColorStop(0,`rgba(${RED},${o})`);c.addColorStop(a(gap*.2),`rgba(${RED},${o})`);c.addColorStop(a(gap*.7),`rgba(${RED},${o*.62})`);c.addColorStop(a(gap+90),`rgba(${RED},.2)`);c.addColorStop(Math.max(a(gap+90),.84),`rgba(${RED},0)`);c.addColorStop(1,`rgba(${RED},0)`);
+  g.save();g.beginPath();g.rect(0,0,w,end);g.clip();g.fillStyle=c;const lap=side?-im.width*.1:0;
+  B.forEach(([y0,h0],i)=>{const L=W*(.66+.2*Math.sin(i*2.1+.6)),pts=[];for(let d=lap;d<=L;d+=9){const q=Math.max(0,d),k=1-Math.exp(-q/130),x=x0-d;
+    const y=y0+(d<0?.26*d:.26*90*(1-Math.exp(-q/90)))+k*11*Math.sin(q*.0105-t*.55+i*.5);
+    let u=h0*(1-k)+k*(h0*.35+h0*1.15*lens(q*(side?.0135:.034)+i*.85-t*.6));u*=1-Math.pow(q/L,2.2);
+    const m=Math.hypot(x-mx,y-my);u*=1+sw*.7*Math.exp(-m*m/16000);pts.push([x,y,0,Math.max(.2,u)])}band(g,pts)});g.restore()}
+function arcs(t){const [g,w]=fit($('arcs'));if(!w)return;const k=w/620,cx=w+36*k,cy=-54*k;
+  for(let i=0;i<15;i++){const r=(70+i*25)*k,f=Math.pow(1-i/15,1.25),pts=[];g.fillStyle=`rgba(${SUN},${(.55+.4*f).toFixed(3)})`;for(let n=0;n<=54;n++){const a=Math.PI*(.46+.6*n/54),u=(1.2+8.6*lens(a*6.5+i*.62-t*.5))*f*k,ca=Math.cos(a),sa=Math.sin(a);pts.push([cx+r*ca,cy+r*sa,u*ca,u*sa])}band(g,pts)}}
+function strip(t){const [g,w,h]=fit($('strip'));if(!w)return;const n=5,q=h/n;g.fillStyle=`rgb(${RED})`;for(let i=-1;i<=n;i++){const pts=[];for(let x=-10;x<=w+10;x+=10)pts.push([x,(i+.5)*q+q*.55*Math.sin(x*.0042+t*.35+i*.25),0,q*(.07+.33*lens(x*.0098-i*.95+t*.5))]);band(g,pts)}}
+function finds(t){document.querySelectorAll('.find path').forEach((p,n)=>{const dn=p.closest('.dn'),up=[],lo=[];for(let x=0;x<=200;x+=8){const v=x/200,u=(dn?1-v:v)*8.4+.9,y=13+2.2*Math.sin(x*.045-t*.8+n);up.push(`${x} ${(y-u*(.8+.2*lens(x*.07-t))).toFixed(1)}`);lo.unshift(`${x} ${(y+u*(.8+.2*lens(x*.07-t))).toFixed(1)}`)}p.setAttribute('d','M'+up.concat(lo).join('L')+'Z')})}
+const seen=new Set,job={ribbons,arcs,strip,pubs:finds},paint=()=>seen.forEach(i=>job[i](T+drift));
+const eye=new IntersectionObserver(es=>{es.forEach(e=>seen[e.isIntersecting?'add':'delete'](e.target.id));paint()},{rootMargin:'80px'});Object.keys(job).forEach(i=>eye.observe($(i)));Object.values(job).forEach(f=>f(T));
+const tick=n=>{requestAnimationFrame(tick);if(still||document.hidden||n-last<30)return;T+=Math.min(.1,(n-last)/1000);last=n;drift+=(scrollY-sy)*.0016;sy=scrollY;sw+=((mx>-1e3?1:0)-sw)*.08;paint()};requestAnimationFrame(tick);
+$('hero').addEventListener('pointermove',e=>{if(e.pointerType==='touch')return;const b=$('hero').getBoundingClientRect();mx=e.clientX-b.left;my=e.clientY-b.top});$('hero').addEventListener('pointerleave',()=>{mx=my=-1e4});
+const label=()=>{$('still').textContent=still?'Play motion':'Pause motion'};$('still').onclick=()=>{still=!still;label()};calm.addEventListener('change',()=>{still=calm.matches;label()});label();
+const re=new ResizeObserver(paint);re.observe($('hero'));re.observe(document.body);$('me').addEventListener('load',paint);document.fonts?.ready.then(paint);
+}
+</script></body></html>
